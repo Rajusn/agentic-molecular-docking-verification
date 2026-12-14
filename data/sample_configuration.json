@@ -1,0 +1,6 @@
+{
+  "receptor": {"id": "EXAMPLE_RECEPTOR", "format": "pdbqt"},
+  "ligand": {"id": "EXAMPLE_LIGAND", "format": "pdbqt"},
+  "engine": "vina",
+  "search_box": {"center": [0, 0, 0], "size": [20, 20, 20]}
+}
